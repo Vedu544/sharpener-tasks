@@ -1,0 +1,7 @@
+.label{
+    display: flex;
+    gap: 1rem
+}
+.expenses{
+    display: flex;
+}

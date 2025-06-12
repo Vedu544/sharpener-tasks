@@ -1,7 +1,6 @@
 {
   "name": "fullstackbookingapp",
   "version": "1.0.0",
-  "description": "",
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -15,5 +14,15 @@
     "mysql2": "^3.6.0",
     "nodemon": "^3.0.1",
     "sequelize": "^6.32.1"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vinayjais/Full-stack-Booking-Appointment-App.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Vinayjais/Full-stack-Booking-Appointment-App/issues"
+  },
+  "homepage": "https://github.com/Vinayjais/Full-stack-Booking-Appointment-App#readme",
+  "description": ""
 }
